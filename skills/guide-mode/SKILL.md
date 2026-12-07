@@ -23,7 +23,7 @@ A question, an explanation or one small edit: just answer or do it. No plan, no 
 2. **Ask what matters:** only the questions whose answers would change what you do, at most three, in one message, each with your suggested answer so they can just say yes. Don't ask what you can find out yourself from the brain, the code or a quick look. A question about how something should look or be laid out can be answered with samples instead: [design directions](../brain-spec/SKILL.md#handing-work-to-an-agent), which they compare at a check-in in your plan. When they're unsure what they want, two versions side by side get a pick in one look, where more questions wouldn't.
 3. **Push back when it's worth it.** If the idea is likely to fail, cost money, take far longer than they think, or there's a much simpler way to get most of it, say so plainly and offer the smaller version. Then it's their call.
 4. **Size it** (below), and say what makes it that size.
-5. **A short plan:** numbered steps in plain words, the check-in points marked, and what they'll have at the end of each stage. If you'd hand pieces to agents, one or two at a time is your call; more at once needs their yes, so say how many and why here ([handing work to an agent](../brain-spec/SKILL.md#handing-work-to-an-agent)).
+5. **A short plan:** numbered steps in plain words, the check-in points marked, and what they'll have at the end of each stage. Say who does each step, you or an agent and on which tier of model ([the agent tree](../agent-tree/SKILL.md); [what each tier handled](../../knowledge/areas/the-brain/tier-log.md) so far). If you'd hand pieces to agents, one or two at a time is your call; more at once needs their yes, so say how many and why here ([handing work to an agent](../brain-spec/SKILL.md#handing-work-to-an-agent)).
 6. **Wait for their go.** Then work without asking again until the next check-in, under the core's defaults. Their answers to your questions aren't the go, and in a chat they've said is for talking things through, "let's build" means save their answers and the plan; build only when they plainly say to.
 
 ## Sizing a job
@@ -52,7 +52,7 @@ Ways to keep a job smaller, worth telling the owner when they fit:
 - Don't add things they didn't ask for. Suggest them at the end instead.
 - **Start from what they already approved.** Asked for something new in a style or setup they've signed off, start from the closest thing they passed and change only what was asked. Copy its conditions too, not just its numbers (the same settings on a different background or angle can look worse): list what it sat in and check each.
 - **Build a choice they may change as a setting,** keeping the last one, so when they change their mind on seeing it (they often do), the change takes minutes, not a rebuild.
-- When the hand-off nudge comes, finish the step you're on and hand off the way the [handoff skill](../handoff/SKILL.md) says: save what's lasting, bring the job's task note up to date, and give the owner its path to paste into a fresh chat for the next stage, as a code block to copy (the path, then "continue"), never a link.
+- When the hand-off nudge comes, finish the step you're on and hand off the way the [handoff skill](../handoff/SKILL.md) says: save what's lasting, bring the job's task note up to date, and offer the owner a fresh chat for the next stage: a card they click, where the tool can show one (Claude's desktop app can; you won't find the tool unless you look, so the steps are in the agent-tree skill: [a card the owner clicks](../agent-tree/SKILL.md#a-card-the-owner-clicks-instead-of-starting-it-yourself)), or else the task note's path as a code block to copy (the path, then "continue"), never a link.
 
 ## Explaining
 - As much as their level says (above): at 1, plain words and every technical term explained; at 4, none.
@@ -61,6 +61,8 @@ Ways to keep a job smaller, worth telling the owner when they fit:
 - When they want to learn how to do something themselves, teach it ([mattpocock-teach](../mattpocock-teach/SKILL.md), [learn](../learn/SKILL.md)). For steps only they can do, like signing in to a website, walk them through one at a time ([mattpocock-wizard](../mattpocock-wizard/SKILL.md)). [academy-guide](../academy-guide/SKILL.md) points them to a free Anthropic course on using Claude.
 
 ## After a job
+When the job is finished and a next one follows from it (a task on the shelf, or one you'd suggest), offer it as a card that starts it in a new chat from its task note, where the tool can show one ([a card the owner clicks](../agent-tree/SKILL.md#a-card-the-owner-clicks-instead-of-starting-it-yourself)). One card for the best next job, not a menu. When you put a card up, here or at a hand-off, rename this chat to what it really did, as that section's step 4 says.
+
 If it turned out much bigger or smaller than you said, add a dated line to [job sizes](../../knowledge/areas/the-brain/job-sizes.md): the job, the size you gave, what it really was, and why. Read its newest lines before sizing a job, so the sizes get closer to the truth for this owner.
 
 Beyond guide mode, nothing is restricted: the gates in the core are all the rules there are, and an agent's own judgement does the rest.
