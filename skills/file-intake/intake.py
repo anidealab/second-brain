@@ -53,7 +53,7 @@ SKIP_DIRS = {"node_modules", "__pycache__", ".venv", "venv", ".git", "$recycle.b
 SKIP_FILES = {"thumbs.db", "desktop.ini", ".ds_store"}
 MAX_CONVERT = 50 * 1024 * 1024   # bytes: a bigger document is listed, not read
 AGENT_TOKENS = 150_000           # about what one agent can read of a subject and still write its notes with a clear head
-# The method table's lines (SKILL.md): documents, and tokens of their text. Starting guesses; lessons tune them.
+# The method table's lines (SKILL.md): documents, and tokens of their text. Starting guesses.
 SIZES = [("small", 30, 100_000), ("medium", 150, 300_000), ("big", 1500, 2_000_000)]
 
 
@@ -232,6 +232,10 @@ def write_survey(work, rows, missing=()):
     exts = collections.Counter(os.path.splitext(r["path"])[1].lower() or "(none)" for r in docs)
     if exts:
         out += ["", "Documents by type: " + ", ".join(f"{e} {n}" for e, n in exts.most_common(15)) + "."]
+    others = collections.Counter(os.path.splitext(r["path"])[1].lower() or "(none)" for r in live if r["kind"] == "other")
+    if others:
+        out += ["", "Marked skipped, as an app's or the system's files: " + ", ".join(f"{e} {n}" for e, n in others.most_common(15))
+                + ". If any of these is what the pile is about, give it an outcome of its own."]
     passed_file = os.path.join(work, "passed-over.txt")
     passed = open(passed_file, encoding="utf-8").read().splitlines() if os.path.isfile(passed_file) else []
     if passed:

@@ -53,7 +53,7 @@ There's no lock and nothing in the middle keeping order: git is the only thing e
 - **A holder that's gone quiet:** if the holder is a chat and the note hasn't changed for two days (`git log -1 --format=%cs -- <path>`), take it over and say so in Progress.
 
 ## Save what's lasting first
-Before you bring the task note up to date, or write a brief or a report, put what should outlive the job where it belongs, as the [brain spec](../brain-spec/SKILL.md#saving-knowledge) says: the owner's answers on the decisions shelf (a line in the project's `answers.md`, or a note of its own for a big choice), research and facts in their notes, lessons about a kind of job in its skill's `LESSONS.md`, friction in the friction log, and jobs still to do as tasks of their own (the owner's with `holder: owner`). The task note links to them rather than copying them. So it stays short, the brain stays the memory, and a later chat finds a fact on its shelf, not buried in a finished task.
+Before you bring the task note up to date, or write a brief or a report, put what should outlive the job where it belongs, as the [brain spec](../brain-spec/SKILL.md#saving-knowledge) says: the owner's answers on the decisions shelf (a line in the project's `answers.md`, or a note of its own for a big choice), research and facts in their notes, how to do a kind of job better in its skill, friction in the friction log, and jobs still to do as tasks of their own (the owner's with `holder: owner`). The task note links to them rather than copying them. So it stays short, the brain stays the memory, and a later chat finds a fact on its shelf, not buried in a finished task.
 
 ## At the end of a stage, or when a chat has to stop
 A big job runs in stages ([guide mode](../guide-mode/SKILL.md)). At the end of each, and whenever a chat has to stop before the work is done (the owner leaving, their plan's limit coming):
@@ -153,7 +153,7 @@ updated: {KIT_DATE}
 ## New creative work: the maker reads only the brief
 The default for making something new where taste decides if it's good: a film, a track, a new site's look, a logo, a brand, a game. Skip it when that matters for the job, and say why.
 
-**What it's for:** whatever a maker has read pulls on what it makes, so it sees this job and not everything the brain has said about jobs like it. In two blind pairs of short films, the team given one page beat the team given about 21,000 words of notes both times. Music, sites and the rest haven't been tried that way, so tell the owner how it went.
+**What it's for:** whatever a maker has read pulls on what it makes, so it sees this job and not everything the brain has said about jobs like it. In two blind pairs of short films, the team given one page beat the team given about 21,000 words of notes both times. [One page for any short film](../film-studio/any-short-film.md) is the general half of that page. Music, sites and the rest haven't been tried that way, so tell the owner how it went.
 
 - **Start in the brain, like any job.** Your chat has the talk with the owner, writes the brief, then finishes, publishes and files what was learned.
 - **The one who makes the creative choices is the fresh one,** not you: by then you've read too much. On a big job that's a lead who starts its own makers ([agent tree](../agent-tree/SKILL.md)).
