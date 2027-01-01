@@ -1,12 +1,12 @@
 {
   "env": {
-    "HYPERFRAMES_NO_TELEMETRY": "1",
     "CLAUDE_CODE_IDLE_COMPACT_MIN_TOKENS": "230000"
   },
   "autoMemoryEnabled": false,
   "enableArtifact": false,
   "disableClaudeAiConnectors": true,
   "autoCompactWindow": 315000,
+  "ultracode": true,
   "hooks": {
     "SessionStart": [
       {
